@@ -84,34 +84,12 @@
       <br>
       <code>Full-Stack</code> · <code>REST API</code> · <code>Backend</code>
     </td>
-
-    <td width="33%" valign="top" align="center">
-      <h3>🛡️ SECURE</h3>
-      <p>Security assessment, vulnerability analysis, and trustworthy systems.</p>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="50" height="50" alt="Linux" />
-      <img src="https://www.kali.org/images/kali-logo.svg" width="50" height="50" alt="Kali Linux" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wireshark/wireshark-original.svg" width="50" height="50" alt="Wireshark" />
-      <img src="https://nmap.org/images/nmap-logo-256x256.png" width="50" height="50" alt="Nmap" />
-      <img src="https://portswigger.net/content/images/logos/portswigger-logo.svg" width="90" height="42" alt="Burp Suite" />
-      <br>
-      <code>Security Assessments</code> · <code>Threat Analysis</code>
-    </td>
-
-    <td width="33%" valign="top" align="center">
-      <h3>🌐 CONNECT</h3>
-      <p>Designing network architecture, resilience, and infrastructure reliability.</p>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cisco/cisco-original.svg" width="50" height="50" alt="Cisco" />
-      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/MikroTik_logo.svg" width="80" height="50" alt="MikroTik" />
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="50" height="50" alt="Linux" />
-      <br>
-      <code>Routing</code> · <code>Switching</code> · <code>Infrastructure</code>
-    </td>
   </tr>
 </table>
 
 <br>
 
-<h2 align="center">🚀 Selected Projects</h2>
+<h2 align="center">Selected Projects</h2>
 
 <table align="center" width="100%">
   <tr>
@@ -152,7 +130,7 @@
 
 <br>
 
-<h2 align="center">🌌 Contribution Cosmos</h2>
+<h2 align="center"> Contribution Cosmos</h2>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=djemelitsapijosias&custom_title=Contribution%20Galaxy&bg_color=0F172A&color=60A5FA&line=60A5FA&point=E7ECEA&area=true&hide_border=true" width="100%" alt="Contribution graph" />
@@ -175,7 +153,7 @@
 
 <br>
 
-<h2 align="center">🏆 GitHub Trophy Showcase</h2>
+<h2 align="center"> GitHub Trophy Showcase</h2>
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=djemelitsapijosias&theme=matrix&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="GitHub trophies" />
@@ -183,7 +161,7 @@
 
 <br>
 
-<h2 align="center">🎯 Professional Focus</h2>
+<h2 align="center"> Professional Focus</h2>
 
 <div align="center">
   <pre><code>BUILD       →   Software Engineering & Digital Solutions
